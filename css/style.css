@@ -531,17 +531,20 @@ main {
 .countdown-container {
     display: flex;
     justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
+    gap: 15px;
+    flex-wrap: nowrap;
     margin-top: 2rem;
+    width: 100%;
 }
 
 .time-box {
     background: var(--color-ivory);
     border: 1px solid var(--color-gold);
     border-radius: 15px;
-    padding: 20px;
-    min-width: 120px;
+    padding: 15px 10px;
+    flex: 1;
+    min-width: 0;
+    max-width: 120px;
     text-align: center;
     box-shadow: 0 5px 15px rgba(212, 175, 55, 0.1);
     transition: var(--transition-smooth);
@@ -915,8 +918,9 @@ main {
     }
     
     .time-box {
-        min-width: 70px;
-        padding: 10px;
+        min-width: 0;
+        padding: 8px;
+        flex: 1;
     }
     
     .time-value {
@@ -1143,6 +1147,22 @@ main {
         display: block;
     }
     
+    .intro-content.glass-overlay {
+        padding: 3rem 1.5rem !important;
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .bismillah {
+        font-size: 1.6rem !important;
+        text-wrap: balance;
+    }
+
+    .welcome-text {
+        font-size: 2.2rem !important;
+        text-wrap: balance;
+    }
+    
     .intro-names-modern {
         font-size: 2.8rem;
     }
@@ -1189,5 +1209,23 @@ main {
     
     .invitation-text {
         font-size: 1.2rem;
+    }
+    .countdown-container {
+        gap: 5px;
+        flex-wrap: nowrap !important;
+    }
+    
+    .time-box {
+        padding: 8px 4px !important;
+        min-width: 0 !important;
+        flex: 1;
+    }
+    
+    .time-value {
+        font-size: 1.4rem !important;
+    }
+    
+    .time-label {
+        font-size: 0.8rem !important;
     }
 }
