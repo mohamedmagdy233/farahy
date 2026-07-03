@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دعوة زفاف | محمد وفرح</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="يسعدنا تشريفكم ومشاركتكم فرحتنا في هذا اليوم المميز. دعوة زفاف المهندس محمد مجدي والآنسة فرح">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Tajawal:wght@300;400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <!-- Audio Element -->
+    <audio id="bg-music">
+        <!-- Surah Ar-Rum, Ayah 21 (Mishary Rashid Alafasy) -->
+        <source src="https://everyayah.com/data/Alafasy_128kbps/030021.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating Action Buttons -->
+    <div class="fab-container">
+        <a href="https://wa.me/201024791856" target="_blank" class="fab whatsapp-fab" title="تواصل عبر واتساب">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <button id="mute-toggle" class="fab music-fab" title="كتم/تشغيل الصوت">
+            <i class="fas fa-volume-up"></i>
+        </button>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-container">
+        <div class="loader-content">
+            <div class="golden-logo">
+                M <span class="logo-heart">♡</span> F
+            </div>
+            <div class="rings-animation">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+            </div>
+            <p class="loader-text">نجهز لك تجربة استثنائية...</p>
+        </div>
+    </div>
+
+    <!-- Cinematic 3D Palace Intro -->
+    <div id="intro" class="intro-container">
+        <!-- 3D Doors -->
+        <div class="palace-door door-left">
+            <div class="door-panel">
+                <div class="door-frame"></div>
+                <div class="door-ornament-top"></div>
+                <div class="door-ornament-bottom"></div>
+                <div class="door-handle handle-left"></div>
+            </div>
+        </div>
+        <div class="palace-door door-right">
+            <div class="door-panel">
+                <div class="door-frame"></div>
+                <div class="door-ornament-top"></div>
+                <div class="door-ornament-bottom"></div>
+                <div class="door-handle handle-right"></div>
+            </div>
+        </div>
+
+        <!-- Intro Content -->
+        <div class="intro-content glass-overlay">
+            <h3 class="bismillah">بسم الله الرحمن الرحيم</h3>
+            <h2 class="welcome-text">تشرفنا بزيارتكم</h2>
+            <button id="open-invitation" class="btn-primary glow-effect pulse-anim">افتح الدعوة</button>
+        </div>
+
+        <!-- Golden Light Ray for when doors open -->
+        <div class="golden-rays"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+
+        <!-- Parallax Background -->
+        <div class="parallax-bg"></div>
+
+        <!-- Particles Container -->
+        <div id="particles"></div>
+
+        <!-- Countdown Section -->
+        <section id="countdown-section" class="countdown-section section-padding" style="padding-bottom: 0;">
+            <div class="container reveal">
+                <h2 class="section-title gold-text">العد التنازلي لفرحتنا</h2>
+                <div class="glass-card" style="padding: 2rem;">
+                    <div class="countdown-container" id="countdown">
+                        <div class="time-box">
+                            <span id="days" class="time-value">00</span>
+                            <span class="time-label">يوم</span>
+                        </div>
+                        <div class="time-box">
+                            <span id="hours" class="time-value">00</span>
+                            <span class="time-label">ساعة</span>
+                        </div>
+                        <div class="time-box">
+                            <span id="minutes" class="time-value">00</span>
+                            <span class="time-label">دقيقة</span>
+                        </div>
+                        <div class="time-box">
+                            <span id="seconds" class="time-value">00</span>
+                            <span class="time-label">ثانية</span>
+                        </div>
+                    </div>
+                    <!-- Add to Calendar Buttons -->
+                    <div class="calendar-buttons"
+                        style="margin-top: 2rem; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=حفل+زفاف+محمد+وفرح&dates=20260829T150000Z/20260829T210000Z&details=يسعدنا+تشريفكم+ومشاركتكم+فرحتنا&location=قاعة+ميرا لاند"
+                            target="_blank" class="btn-primary glow-effect" style="border-radius: 50px;">
+                            <i class="fab fa-google"></i> إضافة لتقويم جوجل
+                        </a>
+                        <a href="data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0AURL:https://share.google/ABqqxfKiPwIKTxwU9%0ADTSTART:20260829T150000Z%0ADTEND:20260829T210000Z%0ASUMMARY:حفل زفاف محمد وفرح%0ADESCRIPTION:يسعدنا تشريفكم ومشاركتكم فرحتنا%0ALOCATION:قاعة ميرالاند%0AEND:VEVENT%0AEND:VCALENDAR"
+                            download="wedding.ics" class="btn-primary glow-effect" style="border-radius: 50px;">
+                            <i class="fab fa-apple"></i> إضافة لتقويم أبل
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Romantic Quote Section -->
+        <section id="quote-section" class="quote-section section-padding">
+            <div class="container reveal">
+                <div class="quote-container glass-card" data-tilt data-tilt-max="3" data-tilt-speed="400">
+                    <i class="fas fa-quote-right gold-icon" style="font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <p class="quran-verse">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا
+                        إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+                    <p class="quran-ref" style="color: var(--color-gold); margin-top: 10px;">صدق الله العظيم</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hero / Invitation Card -->
+        <section id="hero" class="hero-section section-padding">
+            <div class="glass-card invitation-card reveal" data-tilt data-tilt-max="5" data-tilt-speed="400"
+                data-tilt-glare="true" data-tilt-max-glare="0.2">
+                <div class="card-border"></div>
+                <div class="sequential-names">
+                    <div class="seq-item title-text">المهندس</div>
+                    <div class="seq-item name-text">محمد مجدي</div>
+                    <div class="seq-item heart-beat">❤️</div>
+                    <div class="seq-item title-text mt-4">الآنسة</div>
+                    <div class="seq-item name-text">فرح</div>
+                    <div class="seq-item golden-line-text">
+                        <div class="gold-line"></div>
+                        <p>يدعوانكم لمشاركتهما أجمل لحظات العمر</p>
+                        <div class="gold-line"></div>
+                    </div>
+                </div>
+
+                <div class="divider">
+                    <img src="https://img.icons8.com/ios-filled/50/d4af37/horizontal-line.png" alt="divider"
+                        class="divider-img">
+                    <i class="fas fa-ring divider-icon"></i>
+                    <img src="https://img.icons8.com/ios-filled/50/d4af37/horizontal-line.png" alt="divider"
+                        class="divider-img">
+                </div>
+
+                <p class="invitation-text" style="text-wrap: balance;">
+                    بكل الحب والسعادة، نتشرف بدعوتكم لمشاركتنا أجمل لحظات حياتنا.
+                    <br><br>
+                    يسعدنا تشريفكم ومشاركتكم فرحتنا في هذا اليوم المميز.
+                </p>
+
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <i class="far fa-calendar-alt gold-icon"></i>
+                        <h3>التاريخ</h3>
+                        <p>السبت 29 أغسطس 2026</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-map-marker-alt gold-icon"></i>
+                        <h3>المكان</h3>
+                        <p>قاعة ميرا لاند</p>
+                        <p class="small-text">قرية الحامول - المنوفيه</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+        <!-- Location Section -->
+        <section id="location-section" class="location-section section-padding">
+            <div class="container reveal">
+                <h2 class="section-title gold-text">موقع القاعة</h2>
+                <div class="glass-card map-container">
+                    <p class="venue-name">قاعة ميرا لاند</p>
+                    <p class="venue-address">قرية الحامول - المنوفيه</p>
+
+                    <!-- Interactive Map -->
+                    <div class="map-placeholder" style="pointer-events: auto;">
+                        <iframe
+                            src="https://maps.google.com/maps?q=قاعة+ميرا لاند,+قرية+الحامول,+المنوفية&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+
+                    <a href="https://share.google/ABqqxfKiPwIKTxwU9" target="_blank"
+                        class="btn-primary glow-effect map-btn">
+                        <i class="fas fa-map-marked-alt"></i> فتح في خرائط جوجل
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container">
+                <img src="https://img.icons8.com/ios-filled/50/d4af37/wedding-rings.png" alt="Rings"
+                    class="footer-icon">
+                <p class="footer-text">نتشرف بحضوركم ومشاركتكم فرحتنا</p>
+                <p class="footer-names gold-text">محمد ♡ فرح</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Vanilla Tilt JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
