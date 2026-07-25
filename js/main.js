@@ -35,32 +35,33 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (openBtn && introContainer && mainContent) {
         openBtn.addEventListener('click', () => {
+            // Show main content behind the doors BEFORE they open
+            mainContent.classList.remove('hidden');
+            
             // Add opening animation class
             introContainer.classList.add('doors-opening');
             
             // Try to play music automatically when they click (browser policy allows this)
             playAudio();
             
-            // Wait for animation to finish, then show main content
+            // Initialize particles and scroll observer immediately so they are running behind the doors
+            createParticles();
+            initScrollAnimations();
+            
+            // Trigger immediate reveal for hero section so it's ready as doors open
+            setTimeout(() => {
+                document.querySelectorAll('.hero-section .reveal').forEach(el => {
+                    el.classList.add('active');
+                });
+                // Start sequential name animation
+                const seqContainer = document.querySelector('.sequential-names');
+                if (seqContainer) seqContainer.classList.add('start-sequence');
+            }, 100);
+
+            // Wait for animation to finish, then completely hide intro container to allow clicks
             setTimeout(() => {
                 introContainer.style.display = 'none';
-                mainContent.classList.remove('hidden');
-                
-                // Initialize particles and scroll observer once main content is visible
-                createParticles();
-                initScrollAnimations();
-                
-                // Trigger immediate reveal for hero section
-                setTimeout(() => {
-                    document.querySelectorAll('.hero-section .reveal').forEach(el => {
-                        el.classList.add('active');
-                    });
-                    // Start sequential name animation
-                    const seqContainer = document.querySelector('.sequential-names');
-                    if (seqContainer) seqContainer.classList.add('start-sequence');
-                }, 100);
-
-            }, 2500); // Match this with CSS transition time roughly
+            }, 3000); 
         });
     }
 
