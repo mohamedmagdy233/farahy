@@ -844,10 +844,46 @@ main {
 }
 
 /* ==========================================================================
-   Responsive Exceptions
+   Responsive & Performance Exceptions (Mobile)
    ========================================================================== */
+@media screen and (max-width: 768px) {
+    /* Performance Tweaks */
+    .glass-card { backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+    .glass-card::before { display: none; } /* Hide noise SVG on mobile to save GPU */
+    
+    /* Simplify Intro for Mobile */
+    .intro-content.glass-overlay { 
+        backdrop-filter: blur(10px); 
+        -webkit-backdrop-filter: blur(10px); 
+        width: 90%; 
+        max-width: 400px; 
+        padding: 2.5rem 1.5rem; 
+    }
+    .door-panel { background: none; } /* Hide heavy SVG pattern */
+    .door-handle { width: 12px; height: 100px; }
+    .handle-left { right: 15px; }
+    .handle-right { left: 15px; }
+    
+    /* Typography & Spacing */
+    .welcome-text { font-size: 2.2rem; margin-bottom: 2rem; }
+    .bismillah { font-size: 1.5rem; }
+    #open-invitation { font-size: 1.1rem; padding: 15px 40px; }
+    
+    .name-text { font-size: 2.8rem; }
+    .section-padding { padding: 50px 15px; }
+    .invitation-card { width: 100%; padding: 2rem 1rem; }
+    
+    /* Remove blur from scroll animations to prevent massive mobile lag */
+    .reveal { filter: none !important; transform: translateY(30px); }
+    .reveal.active { filter: none !important; transform: translateY(0); }
+}
+
 @media screen and (max-width: 480px) {
     .calendar-buttons { flex-direction: column; width: 100%; align-items: stretch; }
-    .btn-primary { width: 100%; }
+    .btn-primary { width: 100%; justify-content: center; }
     .countdown-container { gap: 8px; }
+    .time-box { padding: 10px; min-width: 60px; flex: 1; }
+    .time-value { font-size: 1.8rem; }
+    .time-label { font-size: 0.8rem; }
+    .map-placeholder { height: 250px; }
 }
