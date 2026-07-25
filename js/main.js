@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const cursor = document.querySelector('.custom-cursor');
     const cursorFollower = document.querySelector('.custom-cursor-follower');
 
-    if (cursor && cursorFollower) {
+    if (cursor && cursorFollower && window.matchMedia("(pointer: fine)").matches) {
         document.addEventListener('mousemove', (e) => {
             cursor.style.left = e.clientX + 'px';
             cursor.style.top = e.clientY + 'px';
@@ -228,12 +228,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 cursor.style.height = '15px';
                 cursor.style.background = 'rgba(212, 175, 55, 0.5)';
                 cursorFollower.style.borderColor = 'transparent';
+                cursorFollower.style.width = '50px';
+                cursorFollower.style.height = '50px';
             });
             el.addEventListener('mouseleave', () => {
-                cursor.style.width = '8px';
-                cursor.style.height = '8px';
+                cursor.style.width = '10px';
+                cursor.style.height = '10px';
                 cursor.style.background = 'var(--color-gold)';
-                cursorFollower.style.borderColor = 'rgba(212, 175, 55, 0.5)';
+                cursorFollower.style.borderColor = 'rgba(212, 175, 55, 0.6)';
+                cursorFollower.style.width = '40px';
+                cursorFollower.style.height = '40px';
             });
         });
     }
